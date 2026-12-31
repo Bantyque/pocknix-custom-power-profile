@@ -1,6 +1,6 @@
 # Pocknix Custom Power
 
-Decky Loader plugin for the **Retroid Pocket 5 running Pocknix**. Live CPU and GPU frequency limits for the `Custom` power profile, with separate settings per game.
+Decky Loader plugin for the **Pocknix**. Live CPU and GPU frequency limits for the `Custom` power profile, with separate settings per game.
 
 - Works only while the `Custom` profile is active.
 - Runs as root (needed to write to `/sys`).
@@ -8,7 +8,7 @@ Decky Loader plugin for the **Retroid Pocket 5 running Pocknix**. Live CPU and G
 - Low voltage tables and untested frequencies can freeze games.
 
 ## Install
-Download `rp5-custom-power.zip` from Releases. In Decky Loader enable Developer mode, then Developer → Install Plugin from ZIP File.
+Download `custom-power.zip` from Releases. In Decky Loader enable Developer mode, then Developer → Install Plugin from ZIP File.
 
 ## Build
     npm install && npm run build
