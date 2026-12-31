@@ -7,6 +7,8 @@ Decky Loader plugin for the **Pocknix**. Live CPU and GPU frequency limits for t
 - "Restore Custom profile" adds the profile back to `/usr/share/pocknix/power-profiles.conf`.
 - Low voltage tables and untested frequencies can freeze games.
 
+Tested on Retroid Pocket 5
+
 ## Install
 Create `custom` power-profile.
 ```
