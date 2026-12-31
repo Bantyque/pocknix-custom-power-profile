@@ -1,4 +1,4 @@
-# RP5 Custom Power
+# Pocknix Custom Power
 
 Decky Loader plugin for the **Retroid Pocket 5 running Pocknix**. Live CPU and GPU frequency limits for the `Custom` power profile, with separate settings per game.
 
