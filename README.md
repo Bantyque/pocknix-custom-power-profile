@@ -23,6 +23,6 @@ Download `custom-power.zip` from Releases. In Decky Loader enable Developer mode
 ## Build
     npm install && npm run build
 
-The plugin zip contains `main.py`, `plugin.json`, `package.json`, `LICENSE` and `dist/index.js` inside a `rp5-custom-power/` folder.
+The plugin zip contains `main.py`, `plugin.json`, `package.json`, `LICENSE` and `dist/index.js` inside a `custom-power/` folder.
 
 License: GPL-3.0-or-later.
