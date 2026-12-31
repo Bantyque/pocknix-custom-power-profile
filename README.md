@@ -9,10 +9,12 @@ Decky Loader plugin for the **Pocknix**. Live CPU and GPU frequency limits for t
 
 ## Install
 Create `custom` power-profile.
-    f=/usr/share/pocknix/power-profiles.conf
-    sudo cp $f ~/power-profiles.conf.orig
-    printf '\n[profile.Custom]\nlabel = Custom\nunderclock = none\ncpu_max = 1.0\ngpu_min = 0.63\ngpu_max = 0.73\n' | sudo tee -a $f
-    sudo systemctl restart pocknix-perfd
+```
+f=/usr/share/pocknix/power-profiles.conf
+sudo cp \$f ~/power-profiles.conf.orig
+printf '\n[profile.Custom]\nlabel = Custom\nunderclock = none\ncpu_max = 1.0\ngpu_min = 0.63\ngpu_max = 0.73\n' | sudo tee -a \$f
+sudo systemctl restart pocknix-perfd
+```
     
 Download `custom-power.zip` from Releases. In Decky Loader enable Developer mode, then Developer → Install Plugin from ZIP File.
 
